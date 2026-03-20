@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+backend/storage/
+
+# Node
+node_modules/
+frontend/dist/
+.pnpm-store/
+frontend/.pnpm-store/
+
+# Env
+.env
+backend/.env
+frontend/.env
+
+# OS
+.DS_Store
